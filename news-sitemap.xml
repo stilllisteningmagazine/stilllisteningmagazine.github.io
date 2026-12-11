@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://www.stilllisteningmagazine.com/start-listening-to/start-listening-to-august</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Still Listening Magazine</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T18:20:34Z</news:publication_date>
+      <news:title>Start Listening To: August</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.stilllisteningmagazine.com/features/photo-diary-genesis-owusu-o2-institute2-birmingham</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Still Listening Magazine</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T16:52:22Z</news:publication_date>
+      <news:title>Photo Diary: Genesis Owusu O2 Institute2 Birmingham</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.stilllisteningmagazine.com/features/photo-diary-westside-cowboy-at-the-leeds-irish-centre</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Still Listening Magazine</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T16:45:22Z</news:publication_date>
+      <news:title>Photo Diary: Westside Cowboy at the Leeds Irish Centre</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://www.stilllisteningmagazine.com/features/cheer-up-it-might-never-happen-the-world-of-belle-and-sebastian</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Still Listening Magazine</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T16:32:59Z</news:publication_date>
+      <news:title>Cheer Up, It Might Never Happen: The World of Belle and Sebastian</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.stilllisteningmagazine.com/start-listening-to/start-listening-to-dvtr</loc>
     <news:news>
       <news:publication>
@@ -9,39 +53,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T12:00:05Z</news:publication_date>
       <news:title>Start Listening To: DVTR</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.stilllisteningmagazine.com/start-listening-to/start-listening-to-sledding</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Still Listening Magazine</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T13:28:00Z</news:publication_date>
-      <news:title>Start Listening To: Sledding</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.stilllisteningmagazine.com/start-listening-to/start-listening-to-mynolia</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Still Listening Magazine</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T13:06:58Z</news:publication_date>
-      <news:title>Start Listening To: Mynolia</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.stilllisteningmagazine.com/reviews/rockie-rode-babylon-review</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Still Listening Magazine</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T12:57:41Z</news:publication_date>
-      <news:title>Rockie Rode - Babylon Review</news:title>
     </news:news>
   </url>
 </urlset>
