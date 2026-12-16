@@ -1,36 +1,3 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
-  <url>
-    <loc>https://www.stilllisteningmagazine.com/reviews/ariana-grande-the-eternal-sunshine-tour-live-album-review</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Still Listening Magazine</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T14:58:29Z</news:publication_date>
-      <news:title>Ariana Grande - the eternal sunshine tour Review</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.stilllisteningmagazine.com/reviews/louis-ohara-how-could-i-hate-you-review</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Still Listening Magazine</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T14:36:09Z</news:publication_date>
-      <news:title>Louis O’Hara - How Could I Hate You Review</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.stilllisteningmagazine.com/reviews/father-hell-trust-some-machines-review</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Still Listening Magazine</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T14:32:01Z</news:publication_date>
-      <news:title>Father Hell - Trust Some Machines Review</news:title>
-    </news:news>
-  </url>
 </urlset>
