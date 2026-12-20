@@ -11,37 +11,4 @@
       <news:title>Every Foo Fighters Album Ranked Worst To Best</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://www.stilllisteningmagazine.com/reviews/serpentwithfeet-sentinel-review</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Still Listening Magazine</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T22:13:09Z</news:publication_date>
-      <news:title>serpentwithfeet – sentinel Review</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.stilllisteningmagazine.com/features/give-the-gift-of-music-still-listenings-christmas-gift-guide</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Still Listening Magazine</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T22:00:26Z</news:publication_date>
-      <news:title>Give the Gift of Music: Still Listening’s Christmas Gift Guide</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://www.stilllisteningmagazine.com/features/12-christmas-songs-you-might-not-know-or-have-forgotten-about</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Still Listening Magazine</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T22:00:00Z</news:publication_date>
-      <news:title>12 Christmas Songs You Might Not Know (or Have Forgotten About)</news:title>
-    </news:news>
-  </url>
 </urlset>
